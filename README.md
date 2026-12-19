@@ -1,7 +1,6 @@
 # Network Intrusion Detection
 
 **Author:** Anthony Reitano  
-**Course:** CS 210 – Data Management in Data Science  
 
 
 ## Project Overview
